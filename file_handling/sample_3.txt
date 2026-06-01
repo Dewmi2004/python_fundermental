@@ -1,0 +1,11 @@
+Python is a popular language.
+It is  used to create projects.
+Python is the best language for Data Science and AI.
+
+ this is an append.
+It is  used to create projects.
+Python is the best language for Data Science and AI.
+
+ this is an append.
+It is  used to create projects.
+Python is the best language for Data Science and AI.

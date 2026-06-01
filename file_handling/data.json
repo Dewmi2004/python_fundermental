@@ -1,0 +1,22 @@
+[
+    {
+    "name":"dewmi",
+    "age":22,
+    "city":"Colombo"
+},
+{
+    "name":"shehara",
+    "age":19,
+    "city":"Colombo"
+},
+{
+    "name":"hashini",
+    "age":23,
+    "city":"galle"
+},
+{
+    "name":"devindi",
+    "age":22,
+    "city":"galle"
+}
+]
